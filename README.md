@@ -63,13 +63,6 @@ Check out my repositories for practical implementations, experiments, and learni
 
 ---
 
-📊 GitHub Statistics
-
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=thangicia&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thangicia&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>---
-
 🤝 Let's Connect
 
 I'm always open to connecting with developers, engineers, and technology enthusiasts, collaborating on projects, and exploring opportunities in Cloud and DevSecOps.
